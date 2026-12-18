@@ -2,7 +2,7 @@
 
 A single bundle of 13 design skills for coding assistants that read `SKILL.md` skills: UI/UX intelligence, front-end design direction, styling, design systems, branding, slides, banners, diagrams and UI review.
 
-Site: https://lance6x5.github.io/design-skills/
+Version 1.1.0 (see `CHANGELOG.md`). Site: https://lance6x5.github.io/design-skills/
 
 | Skill | What it does |
 |---|---|
