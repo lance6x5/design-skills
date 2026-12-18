@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design Skills</title>
+<style>
+:root{color-scheme:dark light;--bg:#0f1220;--fg:#e8eaf6;--mut:#9aa3c7;--card:#181c33;--acc:#7c9cff}
+@media(prefers-color-scheme:light){:root{--bg:#f6f7fb;--fg:#1b1f3b;--mut:#5a6286;--card:#fff;--acc:#3a55d6}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:920px;margin:0 auto;padding:48px 20px}h1{font-size:2.2rem;margin:0 0 6px}p.lead{color:var(--mut);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border-radius:12px;padding:16px;border:1px solid #8883}.card h3{margin:0 0 6px;font-family:ui-monospace,monospace;color:var(--acc);font-size:1rem}
+.card p{margin:0;color:var(--mut);font-size:.93rem}pre{background:var(--card);padding:14px;border-radius:10px;overflow:auto;border:1px solid #8883}
+a{color:var(--acc)}footer{margin-top:36px;color:var(--mut);font-size:.88rem}
+</style></head><body><main>
+<h1>Design Skills</h1>
+<p class="lead">Seven design skills in one bundle: UI/UX intelligence, styling, design systems, branding, slides and banners.</p>
+<div class="grid">
+<div class="card"><h3>ui-ux-pro-max</h3><p>Searchable UI/UX data: 80 styles, 194 palettes, 74 font pairings, 25 chart types, 23 stacks.</p></div>
+<div class="card"><h3>ui-styling</h3><p>shadcn/ui, Tailwind CSS, dark mode, accessible components.</p></div>
+<div class="card"><h3>design</h3><p>Logos, corporate identity mockups, icons, slides, banners, social images.</p></div>
+<div class="card"><h3>design-system</h3><p>Design tokens (primitive, semantic, component) and component specs.</p></div>
+<div class="card"><h3>brand</h3><p>Brand voice, visual identity, messaging, asset checks.</p></div>
+<div class="card"><h3>slides</h3><p>HTML presentations with Chart.js.</p></div>
+<div class="card"><h3>banner-design</h3><p>Banners for social, ads, web heroes and print.</p></div>
+</div>
+<h2>Install</h2>
+<pre>git clone https://github.com/lance6x5/design-skills
+cp -r design-skills/skills/* ~/.claude/skills/</pre>
+<p>Then start a new session. <a href="https://github.com/lance6x5/design-skills">Source on GitHub</a>.</p>
+<footer>Skills by <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">Next Level Builder</a>, MIT licensed. Bundled by lance6x5.</footer>
+</main></body></html>
